@@ -84,7 +84,6 @@ macoffice_rel_notes/
 /*.crt
 
 # IDE
-.vscode
 
 # residual files when running the build-windows tool
 orbit/cmd/desktop/manifest.xml
@@ -105,3 +104,4 @@ tools/test_extensions/hello_world/linux
 
 # Residual files when building fleet_tables extension.
 fleet_tables_*.ext
+config.bat
