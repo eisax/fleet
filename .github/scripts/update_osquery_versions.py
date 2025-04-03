@@ -3,6 +3,8 @@ import re
 import json
 import http.client
 
+import utils.transport
+import utils.session
 # Use GITHUB_WORKSPACE to get the root of your repository
 repo_root = os.environ.get('GITHUB_WORKSPACE', '')
 FILE_PATH = os.path.join(repo_root, 'frontend', 'utilities', 'constants.tsx')
